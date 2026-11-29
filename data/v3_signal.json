@@ -48634,5 +48634,17 @@
     "bull_div": false,
     "buy": false,
     "sell": false
+  },
+  {
+    "date": "2026-11-29",
+    "px_usd": 3704.1,
+    "ma200": 4409.46,
+    "ma20": 3842.05,
+    "rgold": 0.84,
+    "rsi": 41.32,
+    "state": "관망",
+    "bull_div": false,
+    "buy": false,
+    "sell": false
   }
 ]
