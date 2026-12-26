@@ -6001,5 +6001,32 @@
       "fired": "2026-11-18",
       "day": 38
     }
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-27 08:30:01 KST",
+    "px_usd": 3618.6,
+    "ma200": 4288.3275,
+    "ma20": 3695.83,
+    "rgold": 0.8438,
+    "rsi": 40.3582,
+    "state": "관망",
+    "bull_div": false,
+    "buy": false,
+    "sell": false,
+    "state_since": "2026-11-21",
+    "state_days": 37,
+    "state_changed": false,
+    "kimchi_premium_pct": 1.602,
+    "retro_alerts": [],
+    "stale_lag_trading_days": 2,
+    "stale_lag_calendar_days": 4,
+    "data_stale_hold": false,
+    "exec_date": "2026-12-27",
+    "display_state": "매수 구간",
+    "buy_episode": {
+      "fired": "2026-11-18",
+      "day": 39
+    }
   }
 ]
